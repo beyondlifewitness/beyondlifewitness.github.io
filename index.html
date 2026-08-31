@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beyond Life Witness</title>
+<meta name="description" content="Beyond Life Witness — documentary accounts of near-death experience, consciousness and what people say they saw. An account is not a fact.">
+<style>
+  :root{
+    --bg:#0B0E14; --paper:#E4E1D8; --glow:#D3BC8A;
+    --muted:#6E7889; --grid:#212938;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--paper);
+    font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:720px;margin:0 auto;padding:72px 24px 96px}
+  header{
+    border-bottom:1px solid transparent;
+    border-image:linear-gradient(90deg,var(--glow) 0%,var(--grid) 26%,var(--grid) 100%) 1;
+    padding-bottom:32px;margin-bottom:40px}
+  h1{font-size:2.1rem;line-height:1.15;margin:0 0 10px;letter-spacing:-.02em;font-weight:600}
+  .tag{color:var(--glow);font-size:.95rem;letter-spacing:.05em;margin:0;font-style:italic}
+  h2{font-size:1.15rem;margin:40px 0 12px;letter-spacing:-.01em;font-weight:600}
+  p{margin:0 0 16px}
+  ul{margin:0 0 16px;padding-left:22px}
+  li{margin-bottom:8px}
+  a{color:var(--glow)}
+  a:hover{color:var(--paper)}
+  .muted{color:var(--muted)}
+  .box{
+    border:1px solid var(--grid); border-left:3px solid var(--glow);
+    padding:20px 22px; margin:28px 0; background:rgba(255,255,255,.02);
+  }
+  .box h2{margin-top:0}
+  code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:.9em; color:var(--glow);
+  }
+  footer{
+    border-top:1px solid var(--grid); margin-top:56px; padding-top:24px;
+    color:var(--muted); font-size:.9rem;
+  }
+  footer a{color:var(--muted);text-decoration:underline}
+  footer a:hover{color:var(--paper)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>Beyond Life Witness</h1>
+    <p class="tag">An account is not a fact.</p>
+  </header>
+
+  <p>Beyond Life Witness is a documentary project about the edge of human
+  experience: near-death experiences, out-of-body reports, early childhood
+  memories that resist easy explanation, and the scientific work that tries to
+  make sense of them.</p>
+
+  <p>Every episode is built on a single editorial rule. What a person says they
+  experienced is reported as testimony, clearly and respectfully — never restated
+  as established fact. Where research exists, it is cited. Where it does not, the
+  episode says so. The viewer is left to decide what to make of it.</p>
+
+  <h2>Where to watch</h2>
+  <p>Episodes are published on YouTube at
+  <a href="https://www.youtube.com/@beyondlifewitness">@beyondlifewitness</a>.</p>
+
+  <div class="box">
+    <h2>Beyond Life Witness Publisher</h2>
+    <p>This site is also the home page for <strong>Beyond Life Witness
+    Publisher</strong>, a private internal tool used to publish finished episodes
+    to the project's own YouTube channel.</p>
+
+    <p>The tool is not a public service. It has exactly one user — the owner of
+    the Beyond Life Witness channel — and it exists only to move a finished video
+    file, its subtitles and its description onto that channel, and to read back
+    how those episodes performed.</p>
+
+    <p>It requests access to the following Google API scopes:</p>
+    <ul>
+      <li><code>youtube.upload</code> — to upload a completed episode</li>
+      <li><code>youtube</code> — to set the title, description, thumbnail,
+      category and visibility of episodes on the same channel</li>
+      <li><code>youtube.force-ssl</code> — to upload subtitle tracks for those
+      same episodes</li>
+      <li><code>yt-analytics.readonly</code> — to read aggregate performance
+      figures for the channel's own episodes, which inform what the project
+      covers next</li>
+    </ul>
+
+    <p>It does not read, collect or process data belonging to viewers or to any
+    other Google account. See the <a href="privacy.html">Privacy Policy</a> for
+    details.</p>
+  </div>
+
+  <h2>Contact</h2>
+  <p>Questions about the project or the publisher tool:
+  <a href="mailto:beyondlifewitness@gmail.com">beyondlifewitness@gmail.com</a></p>
+
+  <footer>
+    <p><a href="privacy.html">Privacy Policy</a></p>
+    <p>&copy; 2026 Beyond Life Witness</p>
+  </footer>
+
+</div>
+</body>
+</html>
